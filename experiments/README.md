@@ -1,0 +1,3 @@
+# Standalone development experiments
+
+`standalone/` contains the original separately developed MPC, curvature optimizer and velocity manager, plus the alternate racing-line script (renamed to avoid parentheses). These are historical tuning scripts, not imports or entry points of the production node. Their content has been preserved, including any original local paths and plotting code. They may require ROS, OSQP and Matplotlib and map inputs; inspect their arguments and paths before running. The two fully commented historical Python files (`old_ones.py`, `this_one_work.py`) remain in the original uploaded ZIP and are not included in this clean runtime distribution.

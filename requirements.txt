@@ -1,0 +1,6 @@
+# ROS 2 Foxy uses Python 3.8; these bounds keep the original OSQP 0.6 API
+# and NumPy 1.x ABI. The author's installed versions were not supplied.
+numpy>=1.19,<2
+scipy>=1.5,<1.11
+pandas>=1.1,<2.1
+osqp>=0.6.2,<0.7

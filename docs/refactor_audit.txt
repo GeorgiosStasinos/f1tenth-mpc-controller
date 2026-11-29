@@ -1,0 +1,39 @@
+AST equivalence (ignoring source locations): PASS
+4 full core classes; 31 node methods; 3 utility functions; main().
+Constructor equivalent after inlining parameter helpers and normalizing the two home-relative path defaults.
+No algorithmic statements modified.
+Track
+FrenetProjector
+RacingLineManager
+VelocityProfileManager
+_refresh_ratio_locked_weights
+_calculate_theoretical_lap_time
+_on_param_change
+_load_track
+odom_cb
+_rollout_nominal
+atv_matrices
+build_reference_horizon
+osqp_mats
+solve_qp
+control_loop
+_predict_gym_speed
+_gym_speed_request_for_target
+_brake_distance_with_slew
+_braking_guard
+apply_control
+actual_out_of_track
+_reset_lap_diagnostics
+append_traj
+_learn_completed_lap
+_collect_learning_result
+_sim8_maybe_start_at_boundary
+_sim8_abort
+_sim8_watchdog
+_sim8_finish
+finalize_lap_if_needed
+seed_line_offset
+seed_lap_label
+current_seed_speed
+publish_learned_line
+publish_preview

@@ -1,12 +1,17 @@
-logs/
-log/
-
-__pycache__/
-*.py[cod]
-*$py.class
-
+# ROS 2 generated outputs
 build/
 install/
-
+log/
+logs/
+**/offline_logs/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+# Local/editor metadata
 .vscode/
 .idea/
+*Zone.Identifier*
+.DS_Store
