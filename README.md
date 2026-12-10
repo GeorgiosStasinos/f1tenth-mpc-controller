@@ -153,4 +153,5 @@ A geometry test can run without ROS or OSQP. The real solver and worker tests re
 - [OSQP](https://osqp.org/) — quadratic programming solver.
 - Author: Georgios Stasinos — Electrical Engineering / F1TENTH autonomous racing research.
 
-The archive does not choose a license on the author's behalf. Set the repository license and valid maintainer email before public redistribution, and retain applicable third-party notices for any redistributed simulator-derived data or code.
+## License & Author
+Copyright (c) 2026 Georgios Stasinos. Licensed under the [MIT License](LICENSE).
