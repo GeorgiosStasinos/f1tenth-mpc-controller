@@ -4,8 +4,8 @@
   <name>mpc_controller</name>
   <version>0.0.0</version>
   <description>Online racing-line and velocity learning MPC for F1TENTH.</description>
-  <maintainer email="giorgos@todo.todo">giorgos</maintainer>
-  <license>Not yet specified by author</license>
+  <maintainer email="giorgos4544@gmail.com">Georgios Stasinos</maintainer>
+  <license>MIT</license>
   <exec_depend>rclpy</exec_depend>
   <exec_depend>rcl_interfaces</exec_depend>
   <exec_depend>ackermann_msgs</exec_depend>
