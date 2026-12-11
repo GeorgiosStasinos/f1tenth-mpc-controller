@@ -1,0 +1,85 @@
+# Exact defaults from the uploaded integrated controller.
+# track_csv and log_dir retain their home-relative Python defaults; override via launch/CLI.
+mpc_controller:
+  ros__parameters:
+    namespace: ''
+    dt: 0.1
+    N: 10
+    vx_bounds:
+    - 0.8
+    - 8.0
+    vy_abs_max: 4.0
+    wz_abs_max: 10.0
+    e_psi_abs_max: 1.5
+    e_y_abs_max: 1.5
+    delta_bounds:
+    - -0.35
+    - 0.35
+    a_bounds:
+    - -5.5
+    - 3.5
+    delta_rate_max: 3.2
+    a_rate_max: 3.5
+    rho_du: 2.5
+    wheelbase: 0.33
+    vehicle_length: 0.58
+    vehicle_width: 0.31
+    steer_sign: 1.0
+    ff_gain: 1.0
+    do_seed_laps: true
+    seed_laps: 0
+    seed_speed: 3.0
+    seed_hug_speed: 1.8
+    seed_wall_margin: 0.35
+    seed_wall_alpha: 0.45
+    ky_seed: 0.8
+    kpsi_seed: 0.6
+    ey_margin: 0.0
+    lap_wrap_frac: 0.5
+    wrap_window_m: 3.0
+    min_lap_steps: 15
+    fail_frac_thresh: 0.2
+    out_of_track_tol: 0.1
+    exploration_amp: 0.5
+    accept_margin_sec: 0.0
+    line_blend: 0.2
+    line_smooth_window: 11
+    mincurv_enable: true
+    q_vx: 3.5
+    q_vy: 0.1
+    q_wz: 0.05
+    q_epsi: 2.0
+    q_s: 0.0
+    q_ey: 40.0
+    qf_vx: 4.0
+    qf_vy: 0.5
+    qf_wz: 0.5
+    qf_epsi: 2.0
+    qf_s: 0.0
+    qf_ey: 40.0
+    r_delta: 0.5
+    r_a: 0.1
+    w_slack: 20000.0
+    a_lat_ref_max: 10.0
+    curv_speed_floor: 0.03
+    speed_ref_scale: 0.99
+    gym_physics_dt: 0.01
+    gym_a_max: 9.51
+    gym_v_switch: 7.319
+    gym_v_min: -5.0
+    gym_v_max: 20.0
+    tune_q_ey: 35.0
+    tune_q_epsi: 14.0
+    tune_r_delta: 1.6
+    tune_rho_du: 12.0
+    tune_rho_delta: 12.0
+    tune_rho_a: 8.0
+    velocity_learning_enable: true
+    velocity_blend: 0.8
+    velocity_smooth_window: 21
+    velocity_accept_margin_sec: 100.0
+    velocity_data_margin: 0.0
+    velocity_max_step: 1.5
+    sim_only_one_lap_8ms_trial: false
+    viz_frame: map
+    viz_ns: mpc
