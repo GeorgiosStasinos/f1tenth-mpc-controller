@@ -4,7 +4,7 @@ mpc_controller:
   ros__parameters:
     namespace: ''
     dt: 0.1
-    N: 10
+    N: 12
     vx_bounds:
     - 0.8
     - 8.0
@@ -45,7 +45,7 @@ mpc_controller:
     line_blend: 0.2
     line_smooth_window: 11
     mincurv_enable: true
-    q_vx: 2.5
+    q_vx: 3.5
     q_vy: 0.1
     q_wz: 0.05
     q_epsi: 2.0
@@ -68,12 +68,12 @@ mpc_controller:
     gym_v_switch: 7.319
     gym_v_min: -5.0
     gym_v_max: 20.0
-    tune_q_ey: 35.0
-    tune_q_epsi: 14.0
+    tune_q_ey: 45.0
+    tune_q_epsi: 16.0
     tune_r_delta: 1.6
     tune_rho_du: 12.0
-    tune_rho_delta: 12.0
-    tune_rho_a: 8.0
+    tune_rho_delta: 10.0
+    tune_rho_a: 6.0
     velocity_learning_enable: true
     velocity_blend: 0.8
     velocity_smooth_window: 21

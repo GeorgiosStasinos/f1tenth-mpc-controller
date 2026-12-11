@@ -62,7 +62,7 @@ class VelocityProfileManager:
         self.stagnation_min_body_clearance_m = 0.02
         self.stagnation_tried_centers = []
         # Real sector improvement must exceed measurement / control noise.
-        self.stagnation_sector_min_gain_s = 0.04
+        self.stagnation_sector_min_gain_s = 0.04 # 0.04
         self.stagnation_max_lap_regression_s = 0.45
         # Keep local improvements without accumulating unlimited whole-lap
         # losses: the experiment must also remain near the verified best.
@@ -624,6 +624,7 @@ class VelocityProfileManager:
             # Slightly stronger exploration: at most two updates during
             # the original three-lap candidate evaluation, NOT global scaling.
             step = np.where(eligible, min(0.18, self.max_speed_step), 0.0)
+            # step = np.where(eligible, min(0.3, self.max_speed_step), 0.0)
             reason = 'GREED'
         else:
             # A faster valid lap is evidence to reward *observed* overspeed,
@@ -632,6 +633,7 @@ class VelocityProfileManager:
             step = np.where(eligible,
                             np.clip(0.25 * self.blend * local_excess,
                                     0.0, min(0.25, self.max_speed_step)),
+                                    # 0.0, min(0.45, self.max_speed_step)),
                             0.0)
             reason = 'LEARN'
 

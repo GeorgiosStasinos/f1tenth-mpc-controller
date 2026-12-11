@@ -45,7 +45,7 @@ mpc_controller:
     line_blend: 0.2
     line_smooth_window: 11
     mincurv_enable: true
-    q_vx: 2.5
+    q_vx: 3.5
     q_vy: 0.1
     q_wz: 0.05
     q_epsi: 2.0
@@ -59,7 +59,7 @@ mpc_controller:
     qf_ey: 40.0
     r_delta: 0.5
     r_a: 0.1
-    w_slack: 50000.0
+    w_slack: 20000.0
     a_lat_ref_max: 10.0
     curv_speed_floor: 0.03
     speed_ref_scale: 0.99
@@ -68,7 +68,7 @@ mpc_controller:
     gym_v_switch: 7.319
     gym_v_min: -5.0
     gym_v_max: 20.0
-    tune_q_ey: 35.0
+    tune_q_ey: 32.0
     tune_q_epsi: 14.0
     tune_r_delta: 1.6
     tune_rho_du: 12.0

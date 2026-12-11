@@ -512,6 +512,7 @@ class RacingLineManager:
         # Anchor strongly to the original QP line to preserve apex placement.
         anchor_weight = 5.0
         curv_weight = 1.0
+        # curvature_slope_weight = 0.15 # Only for Austin and Silverstone
         curvature_slope_weight = 0.05
         k_limit_weight = 70.0
         dk_limit_weight = 12.0
